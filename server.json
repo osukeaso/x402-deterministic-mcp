@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.osukeaso/x402-deterministic-mcp",
+  "description": "Stateless x402 v2 (Base Mainnet USDC) MCP server for exact rational LP, weighted MaxSAT, 2D NFP polygon nesting, triangle mesh repair, and visible-text / FSM verification.",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "transport_type": "streamable-http",
+      "url": "https://x402-arbitrage-node.x402-arbitrage-node.workers.dev/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/osukeaso/x402-deterministic-mcp",
+    "source": "github"
+  }
+}
