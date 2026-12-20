@@ -4,7 +4,8 @@ Stateless **x402 v2** (Base Mainnet USDC, `eip155:8453`) MCP server and HTTP API
 
 - **Service root:** https://x402-arbitrage-node.x402-arbitrage-node.workers.dev/
 - **MCP endpoint (Streamable HTTP):** `https://x402-arbitrage-node.x402-arbitrage-node.workers.dev/mcp`
-- **Discovery manifest:** https://x402-arbitrage-node.x402-arbitrage-node.workers.dev/.well-known/x402.json
+- **OpenAPI 3.1 (x402scan):** https://x402-arbitrage-node.x402-arbitrage-node.workers.dev/openapi.json
+- **Discovery manifests:** https://x402-arbitrage-node.x402-arbitrage-node.workers.dev/.well-known/x402 and https://x402-arbitrage-node.x402-arbitrage-node.workers.dev/.well-known/x402.json
 - **Agent index:** https://x402-arbitrage-node.x402-arbitrage-node.workers.dev/llms.txt
 
 ## Tools & pricing (Base Mainnet USDC)
