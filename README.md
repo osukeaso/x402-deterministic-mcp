@@ -1,5 +1,7 @@
 # x402 Deterministic MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-osukeaso-x402-deterministic-mcp-d570e0f1/badge.svg)](https://www.tensorblock.co/mcp/servers/github-osukeaso-x402-deterministic-mcp-d570e0f1)
+
 Stateless **x402 v2** (Base Mainnet USDC, `eip155:8453`) MCP server and HTTP API providing deterministic geometry, exact optimization, and visible-text / FSM verification with SHA-256 Merkle audit receipts.
 
 - **Service root:** https://x402-arbitrage-node.x402-arbitrage-node.workers.dev/
